@@ -1,4 +1,6 @@
 :root {
+  --font-display: "Instrument Serif";
+  --font-sans: "Inter";
   --paper: #fbf8f2;
   --paper-deep: #f5f0e6;
   --card: #fffefb;
